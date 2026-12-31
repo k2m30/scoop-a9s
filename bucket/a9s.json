@@ -1,19 +1,19 @@
 {
-    "version": "3.62.0",
+    "version": "3.63.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/k2m30/a9s/releases/download/v3.62.0/a9s_3.62.0_windows_amd64.zip",
+            "url": "https://github.com/k2m30/a9s/releases/download/v3.63.0/a9s_3.63.0_windows_amd64.zip",
             "bin": [
                 "a9s.exe"
             ],
-            "hash": "3de2ad7087e1406eb49a075dd20f34a41bbcbd18875ebb89299b4241c2745f32"
+            "hash": "ca88d7907f3796f960cd88922e8a3a1178788932c13b163223f880e4effff3a9"
         },
         "arm64": {
-            "url": "https://github.com/k2m30/a9s/releases/download/v3.62.0/a9s_3.62.0_windows_arm64.zip",
+            "url": "https://github.com/k2m30/a9s/releases/download/v3.63.0/a9s_3.63.0_windows_arm64.zip",
             "bin": [
                 "a9s.exe"
             ],
-            "hash": "895f27616a5f8286ac3df7a519e1a301636532e33270bae4fee5a8aaf14d02bb"
+            "hash": "8a2fb5a1ee8d2b75f1e18531baa809b454ba9dc31916508bad9416b8c2249a5b"
         }
     },
     "homepage": "https://github.com/k2m30/a9s",
